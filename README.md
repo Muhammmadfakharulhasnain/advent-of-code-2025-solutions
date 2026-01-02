@@ -11,23 +11,7 @@ This repository contains my solutions for **Advent of Code 2025**, a globally re
 
 ---
 
-## 📂 Repository Structure
 
-advent-of-code-2025-solutions/
-│
-├── day01/
-│   └── solution.py
-├── day02/
-│   └── solution.py
-├── day03/
-│   └── solution.py
-├── day04/
-│   └── solution.py
-├── day05/
-│   └── solution.py
-├── day06/
-│   └── solution.py
-└── README.md
 
 
 
